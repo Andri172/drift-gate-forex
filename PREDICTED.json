@@ -1,0 +1,38 @@
+{
+  "handle": "drift-gate-forex-xzvf",
+  "order": {
+    "accepted_at": "2026-12-28T01:53:11.025691Z",
+    "agent_id": "agt_ztzvcr5rstdv5tgknt2hahyabq",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:n5l3krjf6pmjmjypeb7eidbf7pytiyj3crtpm3at",
+    "event_seq": 2712426,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_23dokynys3r2xkb76c7ts7d7cu",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T01:53:11.025691Z"
+  },
+  "receipt": {
+    "agent_id": "agt_ztzvcr5rstdv5tgknt2hahyabq",
+    "body_hash": "a7c59c7d7219cdb2b94af59935429c3f20b83112cd61dc67dea704278f3c5858",
+    "client_order_id": "mf1:n5l3krjf6pmjmjypeb7eidbf7pytiyj3crtpm3at",
+    "commitment": "b20db208766425570782a2dc9a63fd66970102c05a2b5b2f6fb298a4c28f8fb5",
+    "event_seq": 2712426,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_23dokynys3r2xkb76c7ts7d7cu",
+    "seq": 1,
+    "server_time": "2026-12-28T01:53:11.025691Z",
+    "signature": "IQmxUho4x8G112/WmvXRTQQ2T8F+Z6NvXX4ZGnc0KSSavwYZT8BKRoGLnW1TjF4zYoxmFjseufME2gj8qQjiCA==",
+    "version": 1
+  }
+}
